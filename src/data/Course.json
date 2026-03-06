@@ -1,0 +1,50 @@
+{
+  "kursus": [
+    {
+      "id": 1,
+      "nama": "Kursus Pemrograman",
+      "mode": ["Online", "Offline"],
+      "Detail": "Belajar koding mulai dari html, css, js, react dll"
+    },
+    {
+      "id": 2,
+      "nama": "Kursus Desain Grafis",
+      "mode": ["Online", "Offline"],
+      "Detail": "Belajar membuat desain mulai dari dasar teori sampai penggunaan platform seperti Canva & Figma"
+
+    },
+    {
+      "id": 3,
+      "nama": "Kursus Digital Marketing",
+      "mode": ["Online"],
+      "Detail": "Belajar teori pemasaran digital dan penggunaan teknologi pembantu penjualan digital"
+    },
+    {
+      "id": 4,
+      "nama": "Kursus Bahasa Inggris",
+      "mode": ["Online", "Offline"],
+      "Detail": "pokoknya kursus di educourse, banyak kursusnya tinggal pilih aja sendiri, bebas!"
+    },
+    {
+      "id": 5,
+      "nama": "Kursus Public Speaking",
+      "mode": ["Offline"],
+      "Detail": "pokoknya kursus di educourse, banyak kursusnya tinggal pilih aja sendiri, bebas!"
+
+    },
+    {
+      "id": 6,
+      "nama": "Kursus Editing Video",
+      "mode": ["Online"],
+      "Detail": "pokoknya kursus di educourse, banyak kursusnya tinggal pilih aja sendiri, bebas!"
+
+    },
+    {
+      "id": 7,
+      "nama": "Kursus Data Science",
+      "mode": ["Online"],
+      "Detail": "pokoknya kursus di educourse, banyak kursusnya tinggal pilih aja sendiri, bebas!"
+
+    }
+  ]
+}
